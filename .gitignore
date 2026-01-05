@@ -1,0 +1,17 @@
+# Build output
+Debug/
+Release/
+build/
+
+# STM32CubeIDE files
+.settings/
+*.launch
+.project
+.cproject
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
